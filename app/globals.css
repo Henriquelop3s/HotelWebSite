@@ -13,8 +13,11 @@
   scroll-behavior: smooth;
 }
 
-body {
+html, body {
   @apply text-neutral-800 antialiased;
+  /* Prevenir pull-to-refresh apenas com CSS */
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
 .section-padding {

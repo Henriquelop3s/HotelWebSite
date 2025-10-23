@@ -7,10 +7,12 @@ import Gallery from '@/components/Gallery'
 import Location from '@/components/Location'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
+import PreventPullToRefresh from '@/components/PreventPullToRefresh'
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-screen bg-white overflow-y-auto overflow-x-hidden" data-scrollable>
+      <PreventPullToRefresh />
       <Header />
       <Hero />
       <About />

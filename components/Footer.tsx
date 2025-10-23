@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from 'lucide-react'
 
 const Footer = () => {
@@ -92,8 +93,22 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-neutral-800 text-center text-neutral-400 text-sm">
-          <p>&copy; {currentYear} Hotel Elegance. Todos os direitos reservados.</p>
+        <div className="pt-8 border-t border-neutral-800">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+            <p className="text-neutral-400 text-sm">
+              &copy; {currentYear} Hotel Elegance. Todos os direitos reservados.
+            </p>
+            <div className="flex items-center gap-2 text-neutral-400 text-sm">
+              <span>Created by</span>
+              <Image
+                src="/logo.png"
+                alt="Logo"
+                width={160}
+                height={160}
+                className="opacity-70 hover:opacity-100 transition-opacity"
+              />
+            </div>
+          </div>
         </div>
       </div>
     </footer>
